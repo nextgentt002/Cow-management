@@ -1,0 +1,12 @@
+node_modules
+
+/.cache
+0
+/client/node_modules
+/server/node_modules
+/client/package-lock.json
+/server/package-lock.json
+/prisma/dev.sqlite
+/prisma/dev.sqlite-journal
+database.sqlite
+

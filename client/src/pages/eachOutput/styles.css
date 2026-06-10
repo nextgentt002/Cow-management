@@ -1,0 +1,83 @@
+.output-container {
+    background-color: #f0f5e9;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.page-title {
+    color: #d9534f;
+    font-weight: bold;
+}
+
+.output-card {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+}
+
+.output-card .card-header {
+    background-color: #e9ecef;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.date-input {
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.list-label {
+    font-weight: 500;
+}
+
+.days-select {
+    width: 80px;
+}
+
+.batch-print-btn {
+    width: 80%;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.date-selector {
+    display: flex;
+    align-items: center;
+}
+
+.year-select, .month-select {
+    width: 100px;
+}
+
+.action-btn {
+    min-width: 100px;
+}
+
+.graph-btn {
+    min-width: 120px;
+}
+
+.cattle-list-btn {
+    min-width: 150px;
+}
+
+.main-menu-btn {
+    min-width: 150px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .output-container {
+        padding: 10px;
+    }
+    
+    .batch-print-btn {
+        width: 100%;
+    }
+    
+    .action-btn, .graph-btn, .cattle-list-btn {
+        min-width: auto;
+        margin: 5px;
+    }
+} 
